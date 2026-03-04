@@ -1,0 +1,26 @@
+{
+  "skill_name": "laravel-social",
+  "evals": [
+    {
+      "id": 0,
+      "name": "monthly-update",
+      "prompt": "Write social posts for our February product updates blog post. We usually do a thread for this type of content. Here's what shipped:\n\nLaravel Framework:\n- AI SDK: now lets you configure default models (text, images, audio) in config/ai.php\n- Svelte Starter Kit added (Inertia + Svelte)\n- VS Code Test Runner integration — run tests without leaving your editor\n\nLaravel Cloud:\n- Full programmable API — manage deployments, environments, databases, caches, scaling. Works with CI/CD, IaC, AI agents.\n- New CLI with smart defaults\n- MySQL 8.0 EOL notice (April 2026), upgrade guide to 8.4 LTS included\n\nLaravel Forge:\n- npm private package support\n- MySQL 9.x support\n- OpenClaw server type added\n\nLaravel Nightwatch:\n- MCP Server — connect AI assistants directly to browse issues, view stack traces, add comments\n- Linear integration — create/link Linear issues from Nightwatch\n- Sort by issue occurrences\n- Filter by user",
+      "expected_output": "A Twitter/X thread and LinkedIn post for the February product update. Thread should lead with a compelling hook, cover the highlights across products, and close with a link tweet. LinkedIn version should be similarly structured. Both should use ◆ bullets, no hashtags, and sound like confident Laravel brand voice without being AI-fragment-heavy.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "name": "customer-story",
+      "prompt": "Write social posts for this customer story about Superscript migrating to Laravel Cloud:\n\nSuperscript is a digital insurance broker (founded 2016) serving thousands of SMEs. They migrated 5 Laravel apps from Heroku to Laravel Cloud Private Cloud.\n\nKey numbers:\n- 50,000 daily HTTP requests\n- 250,000 daily jobs\n- 80GB database (largest app)\n- 30% cost savings in month 1\n- Projected 50% savings as more envs move to dedicated compute\n- Migration time: 2 hours per smaller app, ~6 hours for the largest\n\nWhat made the difference: hibernation for preview envs, private networking (ISO 27001/SOC 2 compliance), tight Laravel integration, Nightwatch one-click monitoring.\n\nQuote: \"Laravel Cloud's interface is like 20 times faster and it's quite easy to navigate.\" — Erik Gaal, Staff Engineer",
+      "expected_output": "LinkedIn post and Twitter post for this customer story. Should lead with the result (numbers), feel like proof not promotion, sound confident and specific. No hashtags, ◆ bullets if listing things, no AI-sounding fragment stacking.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "ai-packages",
+      "prompt": "Write social posts for this blog post explaining the three Laravel AI packages and when to use each:\n\nThe three packages:\n- Laravel AI SDK: for adding AI features your users interact with. Handles OpenAI, Anthropic, Gemini etc through one API. Supports streaming, queuing, structured output, embeddings, semantic search.\n- Laravel Boost: for helping AI agents (like Cursor/Copilot) write better Laravel code. It gives AI agents access to up-to-date Laravel docs via semantic search of 17,000+ versioned docs.\n- Laravel MCP: for exposing your app to external AI clients like ChatGPT or Claude. Instead of building an API, your app becomes a tool AI can use directly.\n\nThey're not interchangeable but they work together. Full article has code examples for all three.",
+      "expected_output": "LinkedIn post and Twitter post (or short thread). Should open by naming the confusion developers feel (which one do I use?), clarify each package's job clearly, and point to the article. Should NOT fragment-stack. Should sound like a knowledgeable developer talking, not an AI performing punchiness.",
+      "files": []
+    }
+  ]
+}
